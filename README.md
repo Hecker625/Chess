@@ -1,1 +1,1 @@
-# Chess
+Simple text based chess game
